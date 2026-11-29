@@ -4,14 +4,31 @@
     "name": "hack-vibe-x"
   },
   "metadata": {
-    "description": "Domain expertise skills for Claude, such as design and development, each installable on its own."
+    "description": "Domain expertise skills for Claude, such as design and development. Install one skill, one domain, or everything."
   },
   "plugins": [
     {
       "name": "hack-vibe-skills-anti-ai-slop",
-      "source": "./plugins/anti-ai-slop",
+      "source": "./skills/design/anti-ai-slop",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
       "description": "Checks a design, page, UI or UI copy against 60 signals that make work look AI-generated, with severity levels and a fix list.",
+      "category": "design",
+      "version": "0.1.0"
+    },
+    {
+      "name": "hack-vibe-skills-design",
+      "source": "./bundles/design",
+      "description": "Installs every design skill in hack-vibe-skills.",
       "category": "design"
+    },
+    {
+      "name": "hack-vibe-skills-all",
+      "source": "./bundles/all",
+      "description": "Installs every skill in hack-vibe-skills.",
+      "category": "bundle"
     }
   ]
 }

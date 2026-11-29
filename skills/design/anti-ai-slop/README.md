@@ -9,7 +9,7 @@ Checks a design, page, UI or piece of UI copy against 60 signals that make work 
 /plugin install hack-vibe-skills-anti-ai-slop@hack-vibe-skills
 ```
 
-Only this plugin is installed. Other plugins in the marketplace are not loaded.
+Only this skill is installed. To get all design skills, install `hack-vibe-skills-design`; to get everything, install `hack-vibe-skills-all`.
 
 ## Use
 
@@ -31,9 +31,9 @@ Severity: 🔴 critical (6) fix before shipping · 🟠 high (29) fix unless jus
 
 | Path | Contents |
 |---|---|
-| `skills/anti-ai-slop/SKILL.md` | The skill: workflow, report format, verdict rule |
-| `skills/anti-ai-slop/quick-check.md` | The 5 strongest signals and how to spot them |
-| `skills/anti-ai-slop/checklist.md` | All 60 signals with IDs, reasons and severity |
+| `SKILL.md` | The skill: workflow, report format, verdict rule |
+| `quick-check.md` | The 5 strongest signals and how to spot them |
+| `checklist.md` | All 60 signals with IDs, reasons and severity |
 
 ## Reference skills
 
@@ -75,7 +75,7 @@ Apache License 2.0. See `LICENSE` and `NOTICE`.
 /plugin install hack-vibe-skills-anti-ai-slop@hack-vibe-skills
 ```
 
-이 플러그인만 설치됩니다. 마켓플레이스의 다른 플러그인은 불러오지 않습니다.
+이 스킬만 설치됩니다. 디자인 스킬을 모두 받으려면 `hack-vibe-skills-design`, 전부 받으려면 `hack-vibe-skills-all`을 설치합니다.
 
 ## 쓰는 법
 
@@ -97,9 +97,9 @@ Apache License 2.0. See `LICENSE` and `NOTICE`.
 
 | 위치 | 내용 |
 |---|---|
-| `skills/anti-ai-slop/SKILL.md` | 스킬 본문: 작업 순서, 보고 형식, 판정 규칙 |
-| `skills/anti-ai-slop/quick-check.md` | 가장 강력한 신호 5개와 찾는 법 |
-| `skills/anti-ai-slop/checklist.md` | 60개 신호 전체. ID, 이유, 심각도 |
+| `SKILL.md` | 스킬 본문: 작업 순서, 보고 형식, 판정 규칙 |
+| `quick-check.md` | 가장 강력한 신호 5개와 찾는 법 |
+| `checklist.md` | 60개 신호 전체. ID, 이유, 심각도 |
 
 ## 참고한 스킬
 
