@@ -1,0 +1,17 @@
+{
+  "name": "hack-vibe-skills",
+  "owner": {
+    "name": "hack-vibe-x"
+  },
+  "metadata": {
+    "description": "Domain expertise skills for Claude, such as design and development, each installable on its own."
+  },
+  "plugins": [
+    {
+      "name": "hack-vibe-skills-anti-ai-slop",
+      "source": "./plugins/anti-ai-slop",
+      "description": "Checks a design, page, UI or UI copy against 60 signals that make work look AI-generated, with severity levels and a fix list.",
+      "category": "design"
+    }
+  ]
+}

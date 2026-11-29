@@ -1,0 +1,77 @@
+# hack-vibe-skills
+
+Domain expertise skills for Claude, such as design and development. Every plugin lives in this one repository and one marketplace. Add the marketplace once, then install only the plugins you want; a plugin you do not install does not run.
+
+## Install
+
+```
+/plugin marketplace add hack-vibe-x/hack-vibe-skills
+/plugin install hack-vibe-skills-<name>@hack-vibe-skills
+```
+
+Run `/plugin` to browse the list. To get new plugins and versions later: `/plugin marketplace update hack-vibe-skills`.
+
+## Plugins
+
+| Plugin | What it does |
+|---|---|
+| [hack-vibe-skills-anti-ai-slop](plugins/anti-ai-slop/) | Checks a design, page, UI or UI copy against 60 signals that make work look AI-generated. |
+
+Each plugin's README covers its use and what it creates on your computer.
+
+## What is in it
+
+| Path | Contents |
+|---|---|
+| `.claude-plugin/marketplace.json` | The marketplace: one entry per plugin |
+| `plugins/<name>/` | One plugin: its manifest, skills, README, LICENSE, and NOTICE |
+
+## What it creates
+
+| Where | What | Remove |
+|---|---|---|
+| Nothing | The marketplace itself creates nothing. See each plugin's README | |
+
+## License
+
+Apache License 2.0. See `LICENSE` and `NOTICE`.
+
+---
+
+# 한국어
+
+디자인, 개발 같은 분야의 도메인 전문 지식을 담은 Claude 스킬 모음입니다. 모든 플러그인이 이 저장소 하나, 마켓플레이스 하나에 들어 있습니다. 마켓플레이스를 한 번 추가하고, 원하는 플러그인만 골라 설치합니다. 설치하지 않은 플러그인은 동작하지 않습니다.
+
+## 설치
+
+```
+/plugin marketplace add hack-vibe-x/hack-vibe-skills
+/plugin install hack-vibe-skills-<이름>@hack-vibe-skills
+```
+
+`/plugin`을 부르면 목록을 보고 고를 수 있습니다. 새 플러그인과 새 버전은 `/plugin marketplace update hack-vibe-skills`로 받습니다.
+
+## 플러그인
+
+| 플러그인 | 하는 일 |
+|---|---|
+| [hack-vibe-skills-anti-ai-slop](plugins/anti-ai-slop/) | 디자인, 페이지, UI, UI 문구가 AI가 만든 티가 나는지 60개 신호로 점검합니다. |
+
+쓰는 법과 컴퓨터에 만드는 것은 플러그인마다 README에 있습니다.
+
+## 들어 있는 것
+
+| 위치 | 내용 |
+|---|---|
+| `.claude-plugin/marketplace.json` | 마켓플레이스. 플러그인마다 한 줄 |
+| `plugins/<이름>/` | 플러그인 하나: 정보 파일, 스킬, README, LICENSE, NOTICE |
+
+## 만드는 것
+
+| 위치 | 내용 | 지우는 법 |
+|---|---|---|
+| 없음 | 마켓플레이스 자체는 아무것도 만들지 않습니다. 플러그인마다 README를 보세요 | |
+
+## 라이선스
+
+Apache License 2.0입니다. `LICENSE`와 `NOTICE`를 보세요.

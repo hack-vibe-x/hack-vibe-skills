@@ -1,0 +1,16 @@
+# Data folders the plugins create when you try them here
+.hvs-*/
+
+# Local notes and scratch work
+/local/
+
+# skill-creator eval outputs (regenerable)
+*-workspace/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# System and build leftovers
+.DS_Store
+__pycache__/
+node_modules/
